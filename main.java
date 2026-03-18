@@ -1,6 +1,5 @@
-Hello Git
-<<<<<<< HEAD
-Feature update added
-=======
-Bug fixed here
->>>>>>> bug-fix
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Hello Git Project");
+    }
+}
